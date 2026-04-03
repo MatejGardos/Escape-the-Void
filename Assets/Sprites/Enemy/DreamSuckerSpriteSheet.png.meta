@@ -1,0 +1,1913 @@
+fileFormatVersion: 2
+guid: 1e4f1b41120cea546b988f6804d7dc1f
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 10000
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 47
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc6126d79b71c5649a466d73b938c92f
+      internalID: -849290893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 47
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3581d71ef378464fb0b9df3eee3acf1
+      internalID: -1641471696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 46
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5370840a80e1ec54bac31a415817f228
+      internalID: 651790323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 45
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f93bb56b233c4514e86bdf009d39a394
+      internalID: -1806456674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 45
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 126d61a619dc6954fbf8b562963516f3
+      internalID: 1840143486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 45
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a8677c6d72b805408ea1d767737c9a7
+      internalID: 1917239626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 45
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af7883ab66fd8ab41ac4f6aff4436bf2
+      internalID: 1106433518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 46
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a22dc36389cbe046a2735dd1a76d830
+      internalID: 1722383284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 47
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e799d6aa1f60c84c9906d3093ae421f
+      internalID: -2015246530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 48
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19d97cf4124e2d14692fbd3d2184923b
+      internalID: -579543936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 49
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2df6dc49bcc689e41ac2492ee3925ff0
+      internalID: 2040054626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 49
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e446b5b919a46c45b8dec0db2995997
+      internalID: -1792203742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_12
+      rect:
+        serializedVersion: 2
+        x: 1594
+        y: 50
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64c6f05bfb0930d43b1c7270613d6312
+      internalID: -634035744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_13
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 51
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f09ba3016d68349429e04dc917e7af8a
+      internalID: -1674901418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_14
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 51
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a11348820130694488e069eb717fe67c
+      internalID: -43966275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_15
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 51
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f204421ca9226f0468c965657c764c42
+      internalID: 1612113024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_16
+      rect:
+        serializedVersion: 2
+        x: 2106
+        y: 51
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb90671f286159c4b8cf28729253723e
+      internalID: -433650857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_17
+      rect:
+        serializedVersion: 2
+        x: 2234
+        y: 50
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89effa1018b0aca489b1ecbfc787d9c1
+      internalID: -1597326043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_18
+      rect:
+        serializedVersion: 2
+        x: 2362
+        y: 49
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 629eb2fd149268542ba68f6b147addf8
+      internalID: -1651947428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_19
+      rect:
+        serializedVersion: 2
+        x: 2490
+        y: 48
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d83eafcdba096c64289b89a4787138bf
+      internalID: 141625151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_20
+      rect:
+        serializedVersion: 2
+        x: 2618
+        y: 47
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae0df3a07d60ead4ab4dd6f974ffc0dc
+      internalID: -1113004344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_21
+      rect:
+        serializedVersion: 2
+        x: 2746
+        y: 47
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ea154ad0f3eced459f62f8899f3905d
+      internalID: -2134250000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_22
+      rect:
+        serializedVersion: 2
+        x: 2874
+        y: 46
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 389e1d9ebcd08c647bd182a3ac36836f
+      internalID: -1132117883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_23
+      rect:
+        serializedVersion: 2
+        x: 3002
+        y: 45
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5e3232929ff8594bb3dfe5482cf95a1
+      internalID: 30231643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_24
+      rect:
+        serializedVersion: 2
+        x: 3130
+        y: 45
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2acf59b6b83ea4f4e80408c4590c4637
+      internalID: 1721247298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_25
+      rect:
+        serializedVersion: 2
+        x: 3258
+        y: 45
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bcd24ae9c7ac8144bd15a547b87c7a6
+      internalID: 488204642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_26
+      rect:
+        serializedVersion: 2
+        x: 3386
+        y: 45
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96b9689e9e972a54b8bf37380c0a570d
+      internalID: -1326930021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_27
+      rect:
+        serializedVersion: 2
+        x: 3514
+        y: 46
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e023472a90bf7a47b9fea84ea3d8d8d
+      internalID: -2019214966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_28
+      rect:
+        serializedVersion: 2
+        x: 3642
+        y: 47
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5139ccfbc08eae94a94fac4509587311
+      internalID: 1161842583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_29
+      rect:
+        serializedVersion: 2
+        x: 3770
+        y: 48
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a0ce94492be13740b7e82f7cf2cf724
+      internalID: 1410881235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_30
+      rect:
+        serializedVersion: 2
+        x: 3898
+        y: 49
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fbae28fb18cd624ea002c9de7263578
+      internalID: -523177578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_31
+      rect:
+        serializedVersion: 2
+        x: 4026
+        y: 49
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bcebf34b2e4d754eb8bcf9e08941a4d
+      internalID: 239860904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_32
+      rect:
+        serializedVersion: 2
+        x: 4154
+        y: 50
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d25e5cb47fda7af4db19005c11ab5fef
+      internalID: 2031365198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_33
+      rect:
+        serializedVersion: 2
+        x: 4282
+        y: 51
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d334f0e908707a41b10a1c37fb71394
+      internalID: -2030102897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_34
+      rect:
+        serializedVersion: 2
+        x: 4410
+        y: 51
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdd51f72532ded14f8cdc3e42f7e676f
+      internalID: 383036639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_35
+      rect:
+        serializedVersion: 2
+        x: 4538
+        y: 51
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97052850ca294fc4d9cb7adfe574b880
+      internalID: -799133674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_36
+      rect:
+        serializedVersion: 2
+        x: 4666
+        y: 51
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccee1fc4321017743814ee219d61315c
+      internalID: 2138868073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_37
+      rect:
+        serializedVersion: 2
+        x: 4794
+        y: 50
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebc7e81d724e7fe4aa0faeb66dd3061b
+      internalID: -1796170451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_38
+      rect:
+        serializedVersion: 2
+        x: 4922
+        y: 49
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ef0f01369692f94eb62cf9aa2686af0
+      internalID: -1937808723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_39
+      rect:
+        serializedVersion: 2
+        x: 5050
+        y: 48
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a62599fc37e313d45853e4f4c08558ee
+      internalID: 653269492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_40
+      rect:
+        serializedVersion: 2
+        x: 5178
+        y: 47
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da6547416d3f90d44b313b0be84b11f5
+      internalID: -312610571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_41
+      rect:
+        serializedVersion: 2
+        x: 5306
+        y: 47
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 011220832ee48494398d67944321a6d0
+      internalID: -632633103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_42
+      rect:
+        serializedVersion: 2
+        x: 5434
+        y: 46
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a10c4f076da56f4499cbd04f29b3cd4
+      internalID: 588556780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_43
+      rect:
+        serializedVersion: 2
+        x: 5562
+        y: 45
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b2aa0b899a3b35499374850470c73b0
+      internalID: 2112524381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_44
+      rect:
+        serializedVersion: 2
+        x: 5690
+        y: 45
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af5bb9b5dd5a4e740b358ae09d27fc6b
+      internalID: 592676654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_45
+      rect:
+        serializedVersion: 2
+        x: 5818
+        y: 45
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5096946cf9ab8cf44b592aba0fd5f742
+      internalID: 147296058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_46
+      rect:
+        serializedVersion: 2
+        x: 5946
+        y: 45
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2bfaab82ec9cd242871f8e94ce69ba3
+      internalID: 1486954509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_47
+      rect:
+        serializedVersion: 2
+        x: 6074
+        y: 46
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a4d6af5e1d3d1e4ba024db66c33059c
+      internalID: -1974570897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_48
+      rect:
+        serializedVersion: 2
+        x: 6202
+        y: 47
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d228045e24f2ff34fa7b43e47b986bee
+      internalID: -518346729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_49
+      rect:
+        serializedVersion: 2
+        x: 6330
+        y: 48
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 871714499c3d77c47ad33c8927337f9a
+      internalID: -1874939392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_50
+      rect:
+        serializedVersion: 2
+        x: 6458
+        y: 49
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b966c91a2231554bade3d8cc941beca
+      internalID: 2014593500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_51
+      rect:
+        serializedVersion: 2
+        x: 6586
+        y: 49
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b94a3960f7edca94790060fb53ec5c21
+      internalID: 664416894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_52
+      rect:
+        serializedVersion: 2
+        x: 6714
+        y: 50
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60e762789248a9d4aaf2f9cf703ba223
+      internalID: -328141734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_53
+      rect:
+        serializedVersion: 2
+        x: 6842
+        y: 51
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e34b55f56d20f84bacd2070b6f4c41f
+      internalID: -458080717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_54
+      rect:
+        serializedVersion: 2
+        x: 6970
+        y: 51
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d22c5185f859adb4e8806c50744ab8d9
+      internalID: 424774215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_55
+      rect:
+        serializedVersion: 2
+        x: 7098
+        y: 51
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 079229b5694df524fbe26f4c68f5d6fd
+      internalID: -1710382053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_56
+      rect:
+        serializedVersion: 2
+        x: 7226
+        y: 51
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61880f3271976d840805dc0f80b070dd
+      internalID: 1338004089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_57
+      rect:
+        serializedVersion: 2
+        x: 7354
+        y: 50
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd17a64bacc41714bb7a39c78cfd6380
+      internalID: -1872914855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_58
+      rect:
+        serializedVersion: 2
+        x: 7482
+        y: 49
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 139d899d73531764b84dc9733ff7f812
+      internalID: 1684083270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_59
+      rect:
+        serializedVersion: 2
+        x: 7610
+        y: 48
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54a7d3617496f3c409f9cd2c381c70cd
+      internalID: -1216974843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_60
+      rect:
+        serializedVersion: 2
+        x: 7738
+        y: 47
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81b86bfe7752a19428032b6d541ce43e
+      internalID: 963870152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_61
+      rect:
+        serializedVersion: 2
+        x: 7866
+        y: 47
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c5cea739b1fc474db222a2d3cf920b0
+      internalID: 1437944814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_62
+      rect:
+        serializedVersion: 2
+        x: 7994
+        y: 46
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d9bd1915c8da7240904e51cac9e8074
+      internalID: 1233249998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_63
+      rect:
+        serializedVersion: 2
+        x: 8122
+        y: 45
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11a0aaa21241a0c4eb6178f71666b621
+      internalID: 43154219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_64
+      rect:
+        serializedVersion: 2
+        x: 8250
+        y: 45
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afd5010983a0ae247a0cba006489a573
+      internalID: 1787583399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_65
+      rect:
+        serializedVersion: 2
+        x: 8378
+        y: 45
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 994d803c9303bb14aabc6352f76f184d
+      internalID: 14107857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_66
+      rect:
+        serializedVersion: 2
+        x: 8506
+        y: 45
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3129cd85fe698a4d824e5ae5adcf905
+      internalID: 1894119170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_67
+      rect:
+        serializedVersion: 2
+        x: 8634
+        y: 46
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0479d67e48331b343ae79055a6d96f15
+      internalID: 1312807297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_68
+      rect:
+        serializedVersion: 2
+        x: 8762
+        y: 47
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b87ca9712ad4c746ab3624a0dc8dfd3
+      internalID: 668073320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_69
+      rect:
+        serializedVersion: 2
+        x: 8890
+        y: 48
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f29787383e057e4d9c3b398479dd991
+      internalID: -1340146039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_70
+      rect:
+        serializedVersion: 2
+        x: 9018
+        y: 49
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c21c21759a34c9541b19e9d5fecc492c
+      internalID: 49624271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_71
+      rect:
+        serializedVersion: 2
+        x: 9146
+        y: 49
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67a75728b8b47c74a825ad44b97f020f
+      internalID: -2146423644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_72
+      rect:
+        serializedVersion: 2
+        x: 9274
+        y: 50
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 201d6bc49f70a854e94db2d97e1485e0
+      internalID: 1695969698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_73
+      rect:
+        serializedVersion: 2
+        x: 9402
+        y: 51
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61b1360bd1f9b0849a7e39efc51fb8b3
+      internalID: -262639638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_74
+      rect:
+        serializedVersion: 2
+        x: 9530
+        y: 51
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29abfc81d1afa4a47943b154746236d8
+      internalID: 1647360811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_75
+      rect:
+        serializedVersion: 2
+        x: 9658
+        y: 51
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ca339c0a7cc58e428bde1ef76f7295a
+      internalID: -1609157678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_76
+      rect:
+        serializedVersion: 2
+        x: 9786
+        y: 51
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddf32d0983f31a347aef6cd50c8286d7
+      internalID: -1527695518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_77
+      rect:
+        serializedVersion: 2
+        x: 9914
+        y: 50
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ac04c91c8771c74793cd3dc78a4e89d
+      internalID: -2038128238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_78
+      rect:
+        serializedVersion: 2
+        x: 10042
+        y: 49
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c738fad388fa7444b8c12851ae62c98e
+      internalID: 1917498649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DreamSuckerSpriteSheet_79
+      rect:
+        serializedVersion: 2
+        x: 10170
+        y: 48
+        width: 15
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35967b6c8a9fb034ea0b0855d5e46116
+      internalID: -550985916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      DreamSuckerSpriteSheet_0: -849290893
+      DreamSuckerSpriteSheet_1: -1641471696
+      DreamSuckerSpriteSheet_10: 2040054626
+      DreamSuckerSpriteSheet_11: -1792203742
+      DreamSuckerSpriteSheet_12: -634035744
+      DreamSuckerSpriteSheet_13: -1674901418
+      DreamSuckerSpriteSheet_14: -43966275
+      DreamSuckerSpriteSheet_15: 1612113024
+      DreamSuckerSpriteSheet_16: -433650857
+      DreamSuckerSpriteSheet_17: -1597326043
+      DreamSuckerSpriteSheet_18: -1651947428
+      DreamSuckerSpriteSheet_19: 141625151
+      DreamSuckerSpriteSheet_2: 651790323
+      DreamSuckerSpriteSheet_20: -1113004344
+      DreamSuckerSpriteSheet_21: -2134250000
+      DreamSuckerSpriteSheet_22: -1132117883
+      DreamSuckerSpriteSheet_23: 30231643
+      DreamSuckerSpriteSheet_24: 1721247298
+      DreamSuckerSpriteSheet_25: 488204642
+      DreamSuckerSpriteSheet_26: -1326930021
+      DreamSuckerSpriteSheet_27: -2019214966
+      DreamSuckerSpriteSheet_28: 1161842583
+      DreamSuckerSpriteSheet_29: 1410881235
+      DreamSuckerSpriteSheet_3: -1806456674
+      DreamSuckerSpriteSheet_30: -523177578
+      DreamSuckerSpriteSheet_31: 239860904
+      DreamSuckerSpriteSheet_32: 2031365198
+      DreamSuckerSpriteSheet_33: -2030102897
+      DreamSuckerSpriteSheet_34: 383036639
+      DreamSuckerSpriteSheet_35: -799133674
+      DreamSuckerSpriteSheet_36: 2138868073
+      DreamSuckerSpriteSheet_37: -1796170451
+      DreamSuckerSpriteSheet_38: -1937808723
+      DreamSuckerSpriteSheet_39: 653269492
+      DreamSuckerSpriteSheet_4: 1840143486
+      DreamSuckerSpriteSheet_40: -312610571
+      DreamSuckerSpriteSheet_41: -632633103
+      DreamSuckerSpriteSheet_42: 588556780
+      DreamSuckerSpriteSheet_43: 2112524381
+      DreamSuckerSpriteSheet_44: 592676654
+      DreamSuckerSpriteSheet_45: 147296058
+      DreamSuckerSpriteSheet_46: 1486954509
+      DreamSuckerSpriteSheet_47: -1974570897
+      DreamSuckerSpriteSheet_48: -518346729
+      DreamSuckerSpriteSheet_49: -1874939392
+      DreamSuckerSpriteSheet_5: 1917239626
+      DreamSuckerSpriteSheet_50: 2014593500
+      DreamSuckerSpriteSheet_51: 664416894
+      DreamSuckerSpriteSheet_52: -328141734
+      DreamSuckerSpriteSheet_53: -458080717
+      DreamSuckerSpriteSheet_54: 424774215
+      DreamSuckerSpriteSheet_55: -1710382053
+      DreamSuckerSpriteSheet_56: 1338004089
+      DreamSuckerSpriteSheet_57: -1872914855
+      DreamSuckerSpriteSheet_58: 1684083270
+      DreamSuckerSpriteSheet_59: -1216974843
+      DreamSuckerSpriteSheet_6: 1106433518
+      DreamSuckerSpriteSheet_60: 963870152
+      DreamSuckerSpriteSheet_61: 1437944814
+      DreamSuckerSpriteSheet_62: 1233249998
+      DreamSuckerSpriteSheet_63: 43154219
+      DreamSuckerSpriteSheet_64: 1787583399
+      DreamSuckerSpriteSheet_65: 14107857
+      DreamSuckerSpriteSheet_66: 1894119170
+      DreamSuckerSpriteSheet_67: 1312807297
+      DreamSuckerSpriteSheet_68: 668073320
+      DreamSuckerSpriteSheet_69: -1340146039
+      DreamSuckerSpriteSheet_7: 1722383284
+      DreamSuckerSpriteSheet_70: 49624271
+      DreamSuckerSpriteSheet_71: -2146423644
+      DreamSuckerSpriteSheet_72: 1695969698
+      DreamSuckerSpriteSheet_73: -262639638
+      DreamSuckerSpriteSheet_74: 1647360811
+      DreamSuckerSpriteSheet_75: -1609157678
+      DreamSuckerSpriteSheet_76: -1527695518
+      DreamSuckerSpriteSheet_77: -2038128238
+      DreamSuckerSpriteSheet_78: 1917498649
+      DreamSuckerSpriteSheet_79: -550985916
+      DreamSuckerSpriteSheet_8: -2015246530
+      DreamSuckerSpriteSheet_9: -579543936
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
